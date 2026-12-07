@@ -67,7 +67,16 @@ ADD.eng = [
 ["What does the idiom ‘red tape’ mean?",["Excessive official rules and paperwork that cause delay","A danger signal","A ribbon cut at an opening ceremony","A sudden strike by workers"],"Example: ‘Single-window clearance is meant to cut red tape for investors.’"],
 ["One word for: a detailed plan of a journey, listing places and times",["Itinerary","Inventory","Agenda","Diary"],"An inventory is a list of goods in stock; an agenda is a list of items for a meeting."],
 ["One word for: agreed to by everyone",["Unanimous","Anonymous","Unilateral","Universal"],"‘Anonymous’ means without a name; ‘unilateral’ means done by one side only."],
-["Fill in the blank: She is ____ MBA from a reputed institute.",["an","a","the","no article needed"],"‘MBA’ begins with a vowel sound (em), so it takes ‘an’."]
+["Fill in the blank: She is ____ MBA from a reputed institute.",["an","a","the","no article needed"],"‘MBA’ begins with a vowel sound (em), so it takes ‘an’."],
+["Fill in the blank: The manager congratulated her ____ her promotion.",["on","for","at","with"],"We congratulate someone ‘on’ an achievement."],
+["Fill in the blank: She was appointed ____ the post of Industrial Development Officer.",["to","for","on","at"],"A person is appointed ‘to’ a post."],
+["Fill in the blank: The goods were delivered ____ time, exactly at 10 a.m.",["on","in","at","by"],"‘On time’ means punctually; ‘in time’ means early enough."],
+["Choose the meaning of the word ‘mandatory’.",["Compulsory","Optional","Temporary","Illegal"],"Something mandatory is required by a rule or law, for example mandatory safety gear."],
+["Choose the meaning of the word ‘prolific’.",["Producing a great deal","Very lazy","Kept secret","Lasting a short time"],"A prolific writer or factory produces a lot of work or output."],
+["What does the idiom ‘play second fiddle’ mean?",["Take a less important role than someone else","Play music badly","Cheat in a game","Do two jobs at once"],"To play second fiddle is to be in a subordinate position."],
+["One word for: the minimum number of members who must be present for a meeting to be valid",["Quorum","Agenda","Minutes","Majority"],"Without a quorum, decisions taken at the meeting are not valid."],
+["Find the part with an error: ‘He returned back (A) / from Delhi (B) / yesterday (C) / No error (D)’",["A","B","C","D"],"‘Return’ already means ‘come back’, so ‘returned back’ is redundant; say ‘He returned from Delhi’."],
+["Choose the active form: ‘The report was submitted by the officer.’",["The officer submitted the report.","The officer has submitted the report.","The officer was submitting the report.","The report submitted the officer."],"Simple past passive (was + past participle) becomes simple past active."]
 ];
 
 ADD.safe = [
@@ -133,7 +142,14 @@ ADD.safe = [
 ["A short safety meeting held at the work site just before a job starts is called a",["Toolbox talk","Safety audit","HAZOP study","Mock drill"],"Toolbox talks remind workers of the hazards and precautions for that day’s job."],
 ["In the RACE procedure for responding to a fire, the letter ‘A’ stands for",["Alarm – raise the alarm","Aim the extinguisher","Attack the fire","Assemble outside"],"RACE: Rescue, Alarm, Contain (confine), Extinguish or Evacuate."],
 ["If a chemical splashes into a worker’s eyes, the first thing to do is",["Flush the eyes with clean running water for at least 15 minutes","Rub the eyes to remove the chemical","Apply an ointment","Cover the eyes and wait for a doctor"],"Immediate, prolonged washing (e.g. at an eyewash station) reduces damage; then get medical help."],
-["When a noise level rises by 3 dB, the sound energy (intensity) roughly",["Doubles","Halves","Becomes ten times","Stays the same"],"Decibels are logarithmic: +3 dB ≈ double the intensity, +10 dB = ten times."]
+["When a noise level rises by 3 dB, the sound energy (intensity) roughly",["Doubles","Halves","Becomes ten times","Stays the same"],"Decibels are logarithmic: +3 dB ≈ double the intensity, +10 dB = ten times."],
+["If you must escape through a smoke-filled room during a fire, you should",["Crawl low, close to the floor","Stand upright and run","Use the lift","Open all the windows first"],"Smoke and hot gases rise, so the cleanest, coolest air is near the floor."],
+["The first step in dealing with a fire in an electrical panel is to",["Switch off or isolate the power supply","Throw water on it","Open the panel door wide","Cover it with a wet cloth"],"Isolating power removes the shock risk; then a CO₂ or dry powder extinguisher can be used."],
+["Under the Factories Act rules, the generally accepted limit for noise exposure over an 8-hour working day is",["90 dB(A)","60 dB(A)","120 dB(A)","140 dB(A)"],"Above 90 dB(A) for 8 hours, exposure time must be cut or hearing protection used."],
+["Flue gas desulphurisation (FGD) units in coal-fired power plants are installed mainly to remove",["Sulphur dioxide","Carbon dioxide","Fly ash","Nitrogen"],"FGD usually uses limestone slurry to absorb SO₂ from the flue gas."],
+["CEMS, required by pollution control boards for highly polluting industries, stands for",["Continuous Emission Monitoring System","Central Environment Management Scheme","Common Effluent Measuring Station","Certified Emission Monitoring Standard"],"CEMS measures stack emissions in real time and sends the data to the pollution control board."],
+["‘Arc eye’ (welder’s flash), a painful eye injury of welders, is caused by",["Ultraviolet radiation from the welding arc","Infrared heat from hot metal","Noise from the welding machine","Metal fumes"],"Welders use helmets with proper shade filters to block UV radiation."],
+["Large heaps of stored coal are a fire hazard mainly because coal can",["Catch fire on its own through slow oxidation (spontaneous combustion)","Explode when it gets wet","Give off chlorine gas","Melt in sunlight"],"Slow oxidation heats the heap; compacting it and limiting heap height reduce the risk."]
 ];
 
 ADD.env = [
@@ -203,7 +219,17 @@ ADD.env = [
 ["Adding a battery energy storage system (BESS) to a solar plant mainly helps to",["Store daytime solar power for use when the sun is not shining","Make the panels hotter","Turn DC power into heat","Reduce the size of the panels"],"Storage smooths out solar output and supplies power in the evening peak."],
 ["A battery storage system rated 10 MW / 40 MWh can supply 10 MW for about",["4 hours","40 hours","15 minutes","10 hours"],"Hours = energy ÷ power = 40 MWh ÷ 10 MW = 4 h. WBSEDCL tendered such a system with a 50 MW solar plant in Purulia in 2026."],
 ["The Ghatal Master Plan, for which West Bengal allocated ₹1,200 crore in September 2026, aims to",["Control recurring floods in the Ghatal area of Paschim and Purba Medinipur","Build a solar park in Purulia","Clean the Hooghly river in Kolkata","Set up a steel plant in Bankura"],"It improves drainage and channels excess water into the Rupnarayan river; the Centre is to bear 50% of the cost (as of September 2026)."],
-["As of November 2026, West Bengal’s Non-Conventional and Renewable Energy Sources department is held by Minister",["Tapas Roy","Gargi Das Ghosh","Kalyan Chakraborty","Swapan Dasgupta"],"Tapas Roy also holds Industry, Commerce & Enterprises and Public Enterprises & Industrial Reconstruction (portfolios allocated 10 June 2026)."]
+["As of November 2026, West Bengal’s Non-Conventional and Renewable Energy Sources department is held by Minister",["Tapas Roy","Gargi Das Ghosh","Kalyan Chakraborty","Swapan Dasgupta"],"Tapas Roy also holds Industry, Commerce & Enterprises and Public Enterprises & Industrial Reconstruction (portfolios allocated 10 June 2026)."],
+["As of 30 September 2026, India’s total installed renewable energy capacity (excluding nuclear) was about",["299 GW","175 GW","450 GW","125 GW"],"PIB (November 2026) put renewable capacity at 299.25 GW; with 8.78 GW nuclear, non-fossil capacity was about 308 GW."],
+["The Pradhan Mantri Surya Sarovar Yojana, approved by the Union Cabinet in July 2026, aims to set up about 5,000 MW of",["Floating solar plants with battery storage on reservoirs","Rooftop solar on government schools","Offshore wind farms","Small hydro plants in the Himalayas"],"Approved on 31 July 2026 with an outlay of ₹5,070 crore for 2026-27 to 2030-31; projects must add at least 2 hours of storage."],
+["The GOBARdhan National Circular Bioenergy Scheme, approved in August 2026, mainly promotes",["Compressed biogas from organic and farm waste","Nuclear power in rural areas","Coal gasification","Electric two-wheelers"],"Approved on 6 August 2026 with an outlay of ₹23,731 crore (2026-27 to 2035-36), it aims to raise compressed biogas output nearly ten-fold."],
+["India added a record amount of solar capacity in FY 2025-26. About how much?",["44.6 GW","23.8 GW","10 GW","100 GW"],"As per PIB (November 2026), solar additions were 44.61 GW in 2025-26, up from 23.83 GW in 2024-25."],
+["India notified its National Policy on Geothermal Energy in",["September 2025","January 2023","August 2019","March 2015"],"It was notified on 15 September 2025; GSI estimates India’s geothermal potential at about 10,600 MW."],
+["A Renewable Purchase Obligation (RPO) requires electricity distribution companies and large consumers to",["Buy a minimum share of their power from renewable sources","Sell all their solar power to the grid","Build their own coal plants","Stop using diesel generators"],"As of November 2026, the RPO target for 2026-27 is 35.95% of consumption."],
+["In India, ‘small hydro’ projects are those with a capacity of up to",["25 MW","5 MW","100 MW","250 MW"],"Small hydro (up to 25 MW) is handled by MNRE; larger hydro projects come under the Ministry of Power."],
+["As of October 2026, which state had the largest sanctioned capacity under India’s Solar Parks Scheme?",["Gujarat","Rajasthan","Tamil Nadu","West Bengal"],"Gujarat had about 12,150 MW and Rajasthan about 10,726 MW, according to PIB (November 2026)."],
+["Under PM-KUSUM, Component B supports",["Standalone off-grid solar pumps for farmers","Rooftop solar for city homes","Solar street lights in towns","Wind turbines on farmland"],"Component A covers small solar plants on farmland and Component C covers solarising grid-connected pumps and feeders."],
+["India’s Green Energy Corridor project is mainly meant to",["Build transmission lines to carry renewable power into the grid","Plant trees along national highways","Build cycle tracks in cities","Set up electric vehicle charging stations"],"As of February 2026, it had enabled about 24,568 MW of renewable power evacuation, according to PIB."]
 ];
 
 ADD.sci = [
@@ -271,7 +297,14 @@ ADD.sci = [
 ["A device that converts alternating current (AC) into direct current (DC) is a",["Rectifier","Transformer","Inverter","Generator"],"An inverter does the opposite: DC to AC, e.g. for solar panels and home UPS."],
 ["Which of these is a vector quantity?",["Velocity","Speed","Mass","Temperature"],"A vector has both size and direction; speed, mass and temperature have only size (scalars)."],
 ["Atoms that have the same number of neutrons but different atomic numbers are called",["Isotones","Isotopes","Isobars","Isomers"],"Example: carbon-14 and nitrogen-15 both have 8 neutrons."],
-["The transformer used at a power station to raise the voltage for long-distance transmission is a",["Step-up transformer","Step-down transformer","Rectifier","Voltage stabiliser"],"Higher voltage means lower current, so less power is lost as heat (I²R) in the lines."]
+["The transformer used at a power station to raise the voltage for long-distance transmission is a",["Step-up transformer","Step-down transformer","Rectifier","Voltage stabiliser"],"Higher voltage means lower current, so less power is lost as heat (I²R) in the lines."],
+["At constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure. This is",["Boyle’s law","Charles’s law","Avogadro’s law","Ohm’s law"],"Boyle’s law: PV = constant. Charles’s law relates volume and temperature at constant pressure."],
+["The SI unit of acceleration is",["m/s²","m/s","N/kg·s","kg·m/s"],"Acceleration is change in velocity (m/s) per second, so m/s². kg·m/s is the unit of momentum."],
+["For a metallic conductor such as copper, resistance ____ when its temperature rises.",["Increases","Decreases","Stays exactly the same","Becomes zero"],"Hotter metal atoms vibrate more and obstruct the flow of electrons."],
+["Sodium metal is stored under kerosene because it",["Reacts vigorously with air and water","Is very heavy","Is radioactive","Dissolves in kerosene"],"Kerosene keeps oxygen and moisture away from the highly reactive sodium."],
+["A body of mass 5 kg moves at 4 m/s. Its momentum is",["20 kg·m/s","40 kg·m/s","9 kg·m/s","1.25 kg·m/s"],"Momentum = mass × velocity = 5 × 4 = 20 kg·m/s."],
+["The property of a metal that allows it to be drawn into thin wires is",["Ductility","Malleability","Brittleness","Elasticity"],"Malleability is being beaten into sheets; ductility is being drawn into wires."],
+["Heating a sulphide ore strongly in excess air to turn it into an oxide is called",["Roasting","Calcination","Smelting","Refining"],"Calcination heats carbonate ores in limited air; roasting heats sulphide ores in excess air."]
 ];
 
 ADD.comp = [
@@ -331,7 +364,13 @@ ADD.comp = [
 ["Which keyboard shortcut switches between open programs in Windows?",["Alt + Tab","Alt + F4","Shift + Tab","Ctrl + Esc"],"Alt + F4 closes the active window."],
 ["In MS Excel, =COUNTIF(A1:A10,\">50\") returns",["The number of cells in A1:A10 with a value greater than 50","The total of the values greater than 50","The number of non-empty cells in A1:A10","The number of cells equal to 50"],"COUNTIF counts cells that meet one condition; SUMIF adds them."],
 ["Binary addition: 1010 + 0110 = ?",["10000","1111","1100","10110"],"1010 is 10 and 0110 is 6; 10 + 6 = 16 = 10000 in binary."],
-["An email attachment from an unknown sender named ‘invoice.pdf.exe’ is most likely",["Malware disguised as a document","A safe PDF file","A spreadsheet","A picture"],"The real extension is .exe (a program). Hiding it behind ‘.pdf’ is a common phishing trick."]
+["An email attachment from an unknown sender named ‘invoice.pdf.exe’ is most likely",["Malware disguised as a document","A safe PDF file","A spreadsheet","A picture"],"The real extension is .exe (a program). Hiding it behind ‘.pdf’ is a common phishing trick."],
+["In MS Excel, which function shows the current date without the time?",["=TODAY()","=NOW()","=DATE()","=DAY()"],"=NOW() shows both the date and the time; =TODAY() shows only the date."],
+["In MS Word, the shortcut Ctrl + H opens",["Find and Replace","Header","Help","Hyperlink"],"Ctrl + H opens the Replace tab of the Find and Replace box."],
+["In MS Excel, =ROUND(3.456, 1) returns",["3.5","3.4","3.46","3"],"The second argument 1 rounds to one decimal place: 3.456 → 3.5."],
+["In MS PowerPoint, pressing Shift + F5 starts the slide show from",["The current slide","The first slide","The last slide","The slide sorter"],"F5 alone starts the show from the first slide."],
+["In the web address https://psc.wb.gov.in, the top-level domain is",[".in",".gov","psc","https"],"The top-level domain is the last part of the domain name; .in is India’s country-code domain."],
+["A ‘zero-day’ vulnerability is a software flaw that",["Is unknown to the maker or has no fix yet when attackers exploit it","Exists only on the first day of a release","Affects only old computers","Is harmless to users"],"‘Zero days’ refers to the time the developer has had to fix it."]
 ];
 
 ADD.wb = [
@@ -414,7 +453,25 @@ ADD.wb = [
 ["At the national level, the Prime Minister’s Employment Generation Programme (PMEGP) is implemented by",["KVIC (Khadi and Village Industries Commission)","SIDBI","NABARD","RBI"],"In the states it is run through KVIC/KVIB offices and District Industries Centres."],
 ["CGTMSE, set up by the Government of India and SIDBI, provides",["Credit guarantees for collateral-free loans to micro and small enterprises","Export subsidies to large firms","Free land for factories","Skill training to artisans"],"CGTMSE = Credit Guarantee Fund Trust for Micro and Small Enterprises (2000)."],
 ["Under the MSMED Act, 2006, a buyer must pay a micro or small supplier within a maximum of",["45 days (where there is a written agreement)","90 days","180 days","One year"],"Without an agreement the limit is 15 days; late payment attracts compound interest at three times the RBI bank rate."],
-["The PM Vishwakarma scheme, launched on 17 September 2023, mainly supports",["Traditional artisans and craftspeople","Large manufacturers","Software start-ups","Tea garden owners"],"It offers recognition, skill training, a toolkit incentive and collateral-free loans."]
+["The PM Vishwakarma scheme, launched on 17 September 2023, mainly supports",["Traditional artisans and craftspeople","Large manufacturers","Software start-ups","Tea garden owners"],"It offers recognition, skill training, a toolkit incentive and collateral-free loans."],
+["Each wrong answer in the WBPSC Industrial Development Officer written exam carries a negative mark of",["0.25","0.33","0.5","1"],"The written exam has 100 one-mark MCQs in 90 minutes, with 0.25 deducted for each wrong answer."],
+["For the WBPSC IDO post (Advt. No. 15/2024), the final merit list is prepared out of a total of",["115 marks (100 written + 15 interview)","100 marks (written only)","200 marks (written + interview)","150 marks (100 written + 50 interview)"],"The written test carries 100 marks and the personality test 15 marks."],
+["As of November 2026, the West Bengal government had handed industrial land allotment letters to how many companies, in a drive completed before the Pujas?",["33","13","53","100"],"Reports said the plots, about 580 acres of WBIDC and WBIIDC land, could bring in about ₹60,000 crore of investment."],
+["Under the West Bengal Investment Promotion Policy 2026, units holding unused industrial plots allotted earlier were told to start their projects within ____ or return the land.",["3 months","3 years","1 month","10 years"],"As reported in November 2026, the land would be returned against a refund of the original purchase price."],
+["Under the West Bengal Investment Promotion Policy 2026, R&D support of 50% of the investment in R&D facilities is capped at",["₹5 crore","₹50 lakh","₹50 crore","₹500 crore"],"Fully export-oriented units can get 75%, within the same ₹5 crore cap."],
+["Which of these is EXCLUDED from incentives under the West Bengal Investment Promotion Policy 2026?",["Sponge iron plants","Semiconductor units","Food processing units","Shipbuilding"],"The negative list also includes brick kilns, stone crushing, coal washing, tobacco and firecrackers."],
+["Under the West Bengal Investment Promotion Policy 2026, a Certificate of Entitlement for incentives is to be issued within",["45 days","7 days","6 months","1 year"],"As reported in November 2026, payment is due within 30 more days after a claim is made."],
+["Under the West Bengal Investment Promotion Policy 2026, a large unit in a priority area qualifies for EPF reimbursement if it directly employs at least",["200 people","20 people","2,000 people","50 people"],"Outside priority areas the threshold is 400 employees; support is 50% for five years, capped at ₹10 crore."],
+["As of November 2026, West Bengal’s Minister of State for MSME & Textiles is",["Ashok Dinda","Moumita Biswas Mishra","Tapas Roy","Swapan Dasgupta"],"Dipak Barman is the cabinet Minister-in-Charge of MSME & Textiles; Moumita Biswas Mishra is MoS for Industry."],
+["In June 2026, West Bengal’s MSME department said it would give priority to reopening about how many closed MSME factories?",["8,000","800","80,000","8 lakh"],"MoS Ashok Dinda said this at a Merchants’ Chamber of Commerce and Industry session in Kolkata."],
+["According to the state MSME minister (June 2026), West Bengal’s roughly 90 lakh MSMEs employ about",["1.35 crore people","13.5 lakh people","50 lakh people","5 crore people"],"West Bengal is among the states with the largest number of MSMEs in India."],
+["According to a 2026 Primus Partners–ASSOCHAM report, West Bengal’s share of India’s GDP fell from about 10.5% in 1960-61 to about ____ in 2024-25.",["5.5%","8.5%","2.9%","12%"],"The same report put the state’s share of India’s merchandise exports in FY26 at about 2.9%."],
+["As of November 2026, West Bengal had earmarked 90 acres at Haldia for a project of",["PepsiCo","Tata Motors","Maruti Suzuki","Infosys"],"Another 50 acres at Haldia were set aside for a medical equipment manufacturing unit."],
+["The Udyam Assist Platform, launched in January 2023, helps",["Informal micro enterprises without GST or PAN get formally registered","Large companies list on stock exchanges","Exporters get duty refunds","Banks recover bad loans"],"Its certificates are treated like Udyam registration for priority-sector lending."],
+["ZED certification for MSMEs stands for",["Zero Defect Zero Effect","Zonal Enterprise Development","Zero Emission Design","Zero Energy Demand"],"It rates MSMEs on quality (zero defect) and environmental impact (zero effect)."],
+["RAMP, a World Bank-supported programme for MSMEs, stands for",["Raising and Accelerating MSME Performance","Rural Artisan Marketing Programme","Regional Assistance for Micro Producers","Revival of Ailing MSME Plants"],"It is a central sector scheme to strengthen MSME institutions and access to markets and credit."],
+["TReDS helps MSMEs mainly by",["Letting them get early payment by discounting their invoices to large buyers","Giving free land in industrial parks","Granting export licences","Paying their electricity bills"],"TReDS stands for Trade Receivables Discounting System, an online platform regulated by RBI."],
+["The Union Budget 2025-26 announced customised credit cards for micro enterprises registered on the Udyam portal with a limit of",["₹5 lakh","₹50,000","₹25 lakh","₹1 crore"],"West Bengal’s MSME roadmap (August 2026) also mentions bringing the Udyam Credit Card facility to the state."]
 ];
 
 ADD.math = [
@@ -479,7 +536,18 @@ ADD.math = [
 ["What is the smaller angle between the hands of a clock at 9:15?",["172.5°","180°","165°","187.5°"],"|30 × 9 − 5.5 × 15| = |270 − 82.5| = 187.5°; the smaller angle is 360° − 187.5° = 172.5°."],
 ["Find the odd one out: Ammeter, Voltmeter, Barometer, Galvanometer",["Barometer","Ammeter","Voltmeter","Galvanometer"],"The others measure electrical quantities; a barometer measures air pressure."],
 ["Which word CANNOT be formed from the letters of ‘MANUFACTURE’?",["FRACTURE","NATURE","MATURE","FACE"],"MANUFACTURE has only one R, but FRACTURE needs two."],
-["How many triangles are there in a square with both its diagonals drawn?",["8","4","6","10"],"4 small triangles around the centre plus 4 larger ones, each made of half the square."]
+["How many triangles are there in a square with both its diagonals drawn?",["8","4","6","10"],"4 small triangles around the centre plus 4 larger ones, each made of half the square."],
+["Statements: All MSMEs are enterprises. No enterprise is a charity.\nConclusions: I. No MSME is a charity. II. Some charities are MSMEs.",["Only I follows","Only II follows","Both I and II follow","Neither I nor II follows"],"MSMEs lie inside enterprises, which share nothing with charities, so no MSME is a charity and II is false."],
+["Ammeter : Current :: Anemometer : ?",["Wind speed","Humidity","Rainfall","Air pressure"],"An ammeter measures current; an anemometer measures wind speed."],
+["Sita walks 10 m south, turns left and walks 6 m, then turns left and walks 10 m. Where is she now from her starting point?",["6 m east","6 m west","16 m north","10 m east"],"Facing south, a left turn faces east (6 m); another left faces north (10 m), cancelling the 10 m south."],
+["If GOLD is written as EMJB in a code, how is IRON written?",["GPML","KTQP","GPMK","HQNM"],"Each letter moves two places back: I→G, R→P, O→M, N→L."],
+["On which day of the week did 15 August 1947 fall?",["Friday","Monday","Sunday","Thursday"],"India became independent on Friday, 15 August 1947."],
+["How many times are the hands of a clock at right angles in a day (24 hours)?",["44","48","22","24"],"They are at right angles 22 times in 12 hours, so 44 times in 24 hours."],
+["Arrange in dictionary order: 1. Energy 2. Engine 3. Enforce 4. Enemy",["4, 1, 3, 2","1, 4, 3, 2","4, 1, 2, 3","3, 4, 1, 2"],"Enemy (ene-m), Energy (ene-r), Enforce (enf-), Engine (eng-)."],
+["Find the odd one out: Kolkata, Chennai, Mumbai, Bengaluru",["Bengaluru","Kolkata","Chennai","Mumbai"],"The other three are port cities; Bengaluru is inland."],
+["Statement: ‘Apply online for the post before 26 November.’ — a notice.\nAssumptions: I. Candidates can use the internet. II. Applications after 26 November may not be accepted.",["Both I and II are implicit","Only I is implicit","Only II is implicit","Neither is implicit"],"The notice expects online access and sets a deadline, so both are assumed."],
+["How many rectangles (including squares) are there in a 2 × 2 grid of squares?",["9","5","4","8"],"4 small squares + 4 two-square rectangles + 1 whole square = 9."],
+["Which word CAN be formed from the letters of ‘ENVIRONMENT’?",["MENTION","TERMINAL","MOVEMENT","VENTURE"],"TERMINAL needs A, MOVEMENT needs two Ms, VENTURE needs U."]
 ];
 
 for (const k in ADD) {
